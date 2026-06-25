@@ -52,5 +52,5 @@ termux-setup-storage
 Paste and execute this single-line command in your Termux terminal. The script will automatically update your local package indexes, install necessary dependencies, and prompt you with an interactive menu to configure your desktop:
 
 ```
-curl -O https://raw.githubusercontent.com/cloudaii/termux-linux-setup/main/termux-linux-setup.sh && chmod +x termux-linux-setup.sh && ./termux-linux-setup.sh
+curl -O https://raw.githubusercontent.com/cloudaii/Linux_desktop/main/termux-linux-setup.sh && chmod +x termux-linux-setup.sh && ./termux-linux-setup.sh
 ```
