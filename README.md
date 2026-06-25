@@ -43,6 +43,14 @@ Once both applications are installed on your Android device, follow these steps 
 ### Step 1: Open Termux & Grant Storage Permission
 Open your newly installed Termux app and run the following command to ensure Termux can access your device storage:
 
-```bash
+```
 termux-setup-storage
+```
 
+## Step 2: Run the Unified Installer Script
+
+Paste and execute this single-line command in your Termux terminal. The script will automatically update your local package indexes, install necessary dependencies, and prompt you with an interactive menu to configure your desktop:
+
+```
+curl -O https://raw.githubusercontent.com/cloudaii/termux-linux-setup/main/termux-linux-setup.sh && chmod +x termux-linux-setup.sh && ./termux-linux-setup.sh
+```
