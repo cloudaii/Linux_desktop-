@@ -31,7 +31,7 @@ You must install the official, up-to-date terminal application hosted on F-Droid
 
 ### 2. Termux-X11 Display Server
 This application serves as the graphical interface (your external monitor) to display the Linux desktop. Because of rapid updates, the F-Droid build of Termux-X11 is deprecated. Grab the latest nightly package directly from the GitHub pipeline:
-* 👉 [Download Termux-X11 Nightly (GitHub Releases)](https://github.com/termux/termux-x11/actions)
+* 👉 [Download Termux-X11 Nightly (GitHub Releases)](https://github.com/termux/termux-x11/releases/tag/nightly)
 * *Note: Download the `app-arm64-v8a-debug.apk` asset.*
 
 ---
